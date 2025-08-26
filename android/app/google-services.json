@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "844826798825",
+    "project_id": "hiwelcome-6fb0f",
+    "storage_bucket": "hiwelcome-6fb0f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844826798825:android:f2b4de9048ed2af4591e78",
+        "android_client_info": {
+          "package_name": "com.example.hiwelcome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLvYJ3xq0LNiCxzktrTBDrfzFa6Ypl5zw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
